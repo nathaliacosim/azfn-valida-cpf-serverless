@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "serverless_valida_cpf": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7024",
+      "launchBrowser": false
+    }
+  }
+}
